@@ -12,7 +12,7 @@ import SwiftData
 struct WozaArtApp: App {
     var sharedModelContainer: ModelContainer = {
         let schema = Schema([
-            Item.self,
+            Exhibition.self,
         ])
         let modelConfiguration = ModelConfiguration(schema: schema, isStoredInMemoryOnly: false)
 
@@ -22,10 +22,21 @@ struct WozaArtApp: App {
             fatalError("Could not create ModelContainer: \(error)")
         }
     }()
+    
+    /// An object that manages the app's data and state.
+    @State private var modelData = ModelData()
 
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            WozaArtSplitView()
+                .environment(modelData)
+                .frame(minWidth: 375.0, minHeight: 375.0)
+                // Keeps the current window's size for use in scrolling header calculations.
+                .onGeometryChange(for: CGSize.self) { geometry in
+                    geometry.size
+                } action: {
+                    modelData.windowSize = $0
+                }
         }
         .modelContainer(sharedModelContainer)
     }

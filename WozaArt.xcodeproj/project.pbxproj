@@ -6,6 +6,30 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		A52AD5652E30D5B500868648 /* WozaArtApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A52AD5612E30D5B500868648 /* WozaArtApp.swift */; };
+		A52AD5662E30D5B500868648 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A52AD55E2E30D5B500868648 /* Assets.xcassets */; };
+		A52AD5692E30D5BB00868648 /* WozaArtTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A52AD5672E30D5BB00868648 /* WozaArtTests.swift */; };
+		A52AD56D2E30D5BD00868648 /* WozaArtUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A52AD56A2E30D5BD00868648 /* WozaArtUITests.swift */; };
+		A52AD56E2E30D5BD00868648 /* WozaArtUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A52AD56B2E30D5BD00868648 /* WozaArtUITestsLaunchTests.swift */; };
+		A52AD5702E30D5CE00868648 /* Exhibition.swift in Sources */ = {isa = PBXBuildFile; fileRef = A52AD56F2E30D5CA00868648 /* Exhibition.swift */; };
+		A52AD5752E30D83C00868648 /* ExhibitionStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = A52AD5742E30D83800868648 /* ExhibitionStatus.swift */; };
+		A52AD5772E30D84200868648 /* SubmissionStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = A52AD5762E30D83F00868648 /* SubmissionStatus.swift */; };
+		A52AD5792E30DA2C00868648 /* ModelData.swift in Sources */ = {isa = PBXBuildFile; fileRef = A52AD5782E30DA2800868648 /* ModelData.swift */; };
+		A52AD5812E30DCF800868648 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A52AD5802E30DCF800868648 /* Preview Assets.xcassets */; };
+		A52AD5832E30DD0B00868648 /* ExhibitionSampleData.swift in Sources */ = {isa = PBXBuildFile; fileRef = A52AD5822E30DD0600868648 /* ExhibitionSampleData.swift */; };
+		A52AD5852E30DEE000868648 /* ModelContainerPreviews.swift in Sources */ = {isa = PBXBuildFile; fileRef = A52AD5842E30DEDB00868648 /* ModelContainerPreviews.swift */; };
+		A52AD5882E30EBEB00868648 /* WozaArtSplitView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A52AD5872E30EBE300868648 /* WozaArtSplitView.swift */; };
+		A52AD58B2E30EC5F00868648 /* NavigationOptions.swift in Sources */ = {isa = PBXBuildFile; fileRef = A52AD58A2E30EC5A00868648 /* NavigationOptions.swift */; };
+		A52AD58F2E30EDAA00868648 /* ExhibitionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A52AD58E2E30EDA600868648 /* ExhibitionsView.swift */; };
+		A52AD5932E30EE2800868648 /* SubmissionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A52AD5922E30EE2500868648 /* SubmissionsView.swift */; };
+		A52AD5972E30EE8800868648 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A52AD5962E30EE8500868648 /* SettingsView.swift */; };
+		A57C66872E32A704009C4F46 /* ExhibitionListItemView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A57C66862E32A6FD009C4F46 /* ExhibitionListItemView.swift */; };
+		A57C66892E32A839009C4F46 /* ReadabilityRoundedRectangle.swift in Sources */ = {isa = PBXBuildFile; fileRef = A57C66882E32A831009C4F46 /* ReadabilityRoundedRectangle.swift */; };
+		A5FABBD72E5050A1007A8ED7 /* FlexibleHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5FABBD62E50509C007A8ED7 /* FlexibleHeader.swift */; };
+		A5FABBD92E5052A2007A8ED7 /* ExhibitionFeaturedItemView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5FABBD82E505298007A8ED7 /* ExhibitionFeaturedItemView.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		A52AD5322E30A95B00868648 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,25 +51,28 @@
 		A52AD5222E30A95900868648 /* WozaArt.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WozaArt.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		A52AD5312E30A95B00868648 /* WozaArtTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WozaArtTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		A52AD53B2E30A95B00868648 /* WozaArtUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WozaArtUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A52AD55E2E30D5B500868648 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A52AD5612E30D5B500868648 /* WozaArtApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WozaArtApp.swift; sourceTree = "<group>"; };
+		A52AD5672E30D5BB00868648 /* WozaArtTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WozaArtTests.swift; sourceTree = "<group>"; };
+		A52AD56A2E30D5BD00868648 /* WozaArtUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WozaArtUITests.swift; sourceTree = "<group>"; };
+		A52AD56B2E30D5BD00868648 /* WozaArtUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WozaArtUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		A52AD56F2E30D5CA00868648 /* Exhibition.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Exhibition.swift; sourceTree = "<group>"; };
+		A52AD5742E30D83800868648 /* ExhibitionStatus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExhibitionStatus.swift; sourceTree = "<group>"; };
+		A52AD5762E30D83F00868648 /* SubmissionStatus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubmissionStatus.swift; sourceTree = "<group>"; };
+		A52AD5782E30DA2800868648 /* ModelData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelData.swift; sourceTree = "<group>"; };
+		A52AD5802E30DCF800868648 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		A52AD5822E30DD0600868648 /* ExhibitionSampleData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExhibitionSampleData.swift; sourceTree = "<group>"; };
+		A52AD5842E30DEDB00868648 /* ModelContainerPreviews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModelContainerPreviews.swift; sourceTree = "<group>"; };
+		A52AD5872E30EBE300868648 /* WozaArtSplitView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WozaArtSplitView.swift; sourceTree = "<group>"; };
+		A52AD58A2E30EC5A00868648 /* NavigationOptions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavigationOptions.swift; sourceTree = "<group>"; };
+		A52AD58E2E30EDA600868648 /* ExhibitionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExhibitionsView.swift; sourceTree = "<group>"; };
+		A52AD5922E30EE2500868648 /* SubmissionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SubmissionsView.swift; sourceTree = "<group>"; };
+		A52AD5962E30EE8500868648 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		A57C66862E32A6FD009C4F46 /* ExhibitionListItemView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExhibitionListItemView.swift; sourceTree = "<group>"; };
+		A57C66882E32A831009C4F46 /* ReadabilityRoundedRectangle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReadabilityRoundedRectangle.swift; sourceTree = "<group>"; };
+		A5FABBD62E50509C007A8ED7 /* FlexibleHeader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FlexibleHeader.swift; sourceTree = "<group>"; };
+		A5FABBD82E505298007A8ED7 /* ExhibitionFeaturedItemView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExhibitionFeaturedItemView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		A52AD5242E30A95900868648 /* WozaArt */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = WozaArt;
-			sourceTree = "<group>";
-		};
-		A52AD5342E30A95B00868648 /* WozaArtTests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = WozaArtTests;
-			sourceTree = "<group>";
-		};
-		A52AD53E2E30A95B00868648 /* WozaArtUITests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = WozaArtUITests;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		A52AD51F2E30A95900868648 /* Frameworks */ = {
@@ -75,9 +102,9 @@
 		A52AD5192E30A95900868648 = {
 			isa = PBXGroup;
 			children = (
-				A52AD5242E30A95900868648 /* WozaArt */,
-				A52AD5342E30A95B00868648 /* WozaArtTests */,
-				A52AD53E2E30A95B00868648 /* WozaArtUITests */,
+				A52AD5622E30D5B500868648 /* WozaArt */,
+				A52AD5682E30D5BB00868648 /* WozaArtTests */,
+				A52AD56C2E30D5BD00868648 /* WozaArtUITests */,
 				A52AD5232E30A95900868648 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -90,6 +117,136 @@
 				A52AD53B2E30A95B00868648 /* WozaArtUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		A52AD55D2E30D5B500868648 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				A52AD57B2E30DBA100868648 /* Exhibitions */,
+				A52AD5782E30DA2800868648 /* ModelData.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		A52AD5622E30D5B500868648 /* WozaArt */ = {
+			isa = PBXGroup;
+			children = (
+				A52AD5862E30E17B00868648 /* Views */,
+				A52AD55E2E30D5B500868648 /* Assets.xcassets */,
+				A52AD5612E30D5B500868648 /* WozaArtApp.swift */,
+				A52AD55D2E30D5B500868648 /* Model */,
+				A52AD57E2E30DCC900868648 /* Preview Content */,
+			);
+			path = WozaArt;
+			sourceTree = "<group>";
+		};
+		A52AD5682E30D5BB00868648 /* WozaArtTests */ = {
+			isa = PBXGroup;
+			children = (
+				A52AD5672E30D5BB00868648 /* WozaArtTests.swift */,
+			);
+			path = WozaArtTests;
+			sourceTree = "<group>";
+		};
+		A52AD56C2E30D5BD00868648 /* WozaArtUITests */ = {
+			isa = PBXGroup;
+			children = (
+				A52AD56A2E30D5BD00868648 /* WozaArtUITests.swift */,
+				A52AD56B2E30D5BD00868648 /* WozaArtUITestsLaunchTests.swift */,
+			);
+			path = WozaArtUITests;
+			sourceTree = "<group>";
+		};
+		A52AD57B2E30DBA100868648 /* Exhibitions */ = {
+			isa = PBXGroup;
+			children = (
+				A52AD5762E30D83F00868648 /* SubmissionStatus.swift */,
+				A52AD5742E30D83800868648 /* ExhibitionStatus.swift */,
+				A52AD56F2E30D5CA00868648 /* Exhibition.swift */,
+			);
+			path = Exhibitions;
+			sourceTree = "<group>";
+		};
+		A52AD57E2E30DCC900868648 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				A52AD5802E30DCF800868648 /* Preview Assets.xcassets */,
+				A52AD5822E30DD0600868648 /* ExhibitionSampleData.swift */,
+				A52AD5842E30DEDB00868648 /* ModelContainerPreviews.swift */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		A52AD5862E30E17B00868648 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A52AD5942E30EE7300868648 /* Settings */,
+				A52AD5902E30EE1400868648 /* Submissions */,
+				A52AD58C2E30ED8800868648 /* Exhibitions */,
+				A52AD5892E30EC4700868648 /* Woza Art Split View */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A52AD5892E30EC4700868648 /* Woza Art Split View */ = {
+			isa = PBXGroup;
+			children = (
+				A52AD58A2E30EC5A00868648 /* NavigationOptions.swift */,
+				A52AD5872E30EBE300868648 /* WozaArtSplitView.swift */,
+			);
+			path = "Woza Art Split View";
+			sourceTree = "<group>";
+		};
+		A52AD58C2E30ED8800868648 /* Exhibitions */ = {
+			isa = PBXGroup;
+			children = (
+				A5FABBD62E50509C007A8ED7 /* FlexibleHeader.swift */,
+				A52AD58D2E30ED9B00868648 /* Exhibitions View */,
+			);
+			path = Exhibitions;
+			sourceTree = "<group>";
+		};
+		A52AD58D2E30ED9B00868648 /* Exhibitions View */ = {
+			isa = PBXGroup;
+			children = (
+				A57C66882E32A831009C4F46 /* ReadabilityRoundedRectangle.swift */,
+				A5FABBD82E505298007A8ED7 /* ExhibitionFeaturedItemView.swift */,
+				A57C66862E32A6FD009C4F46 /* ExhibitionListItemView.swift */,
+				A52AD58E2E30EDA600868648 /* ExhibitionsView.swift */,
+			);
+			path = "Exhibitions View";
+			sourceTree = "<group>";
+		};
+		A52AD5902E30EE1400868648 /* Submissions */ = {
+			isa = PBXGroup;
+			children = (
+				A52AD5912E30EE1F00868648 /* Submissions */,
+			);
+			path = Submissions;
+			sourceTree = "<group>";
+		};
+		A52AD5912E30EE1F00868648 /* Submissions */ = {
+			isa = PBXGroup;
+			children = (
+				A52AD5922E30EE2500868648 /* SubmissionsView.swift */,
+			);
+			path = Submissions;
+			sourceTree = "<group>";
+		};
+		A52AD5942E30EE7300868648 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				A52AD5952E30EE7C00868648 /* Settings */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		A52AD5952E30EE7C00868648 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				A52AD5962E30EE8500868648 /* SettingsView.swift */,
+			);
+			path = Settings;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -106,9 +263,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				A52AD5242E30A95900868648 /* WozaArt */,
 			);
 			name = WozaArt;
 			packageProductDependencies = (
@@ -130,9 +284,6 @@
 			dependencies = (
 				A52AD5332E30A95B00868648 /* PBXTargetDependency */,
 			);
-			fileSystemSynchronizedGroups = (
-				A52AD5342E30A95B00868648 /* WozaArtTests */,
-			);
 			name = WozaArtTests;
 			packageProductDependencies = (
 			);
@@ -152,9 +303,6 @@
 			);
 			dependencies = (
 				A52AD53D2E30A95B00868648 /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				A52AD53E2E30A95B00868648 /* WozaArtUITests */,
 			);
 			name = WozaArtUITests;
 			packageProductDependencies = (
@@ -212,6 +360,8 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A52AD5812E30DCF800868648 /* Preview Assets.xcassets in Resources */,
+				A52AD5662E30D5B500868648 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -236,6 +386,22 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A5FABBD92E5052A2007A8ED7 /* ExhibitionFeaturedItemView.swift in Sources */,
+				A57C66892E32A839009C4F46 /* ReadabilityRoundedRectangle.swift in Sources */,
+				A57C66872E32A704009C4F46 /* ExhibitionListItemView.swift in Sources */,
+				A52AD5852E30DEE000868648 /* ModelContainerPreviews.swift in Sources */,
+				A52AD5752E30D83C00868648 /* ExhibitionStatus.swift in Sources */,
+				A52AD5792E30DA2C00868648 /* ModelData.swift in Sources */,
+				A52AD58B2E30EC5F00868648 /* NavigationOptions.swift in Sources */,
+				A52AD5832E30DD0B00868648 /* ExhibitionSampleData.swift in Sources */,
+				A52AD5932E30EE2800868648 /* SubmissionsView.swift in Sources */,
+				A52AD5702E30D5CE00868648 /* Exhibition.swift in Sources */,
+				A52AD5652E30D5B500868648 /* WozaArtApp.swift in Sources */,
+				A52AD5772E30D84200868648 /* SubmissionStatus.swift in Sources */,
+				A52AD5882E30EBEB00868648 /* WozaArtSplitView.swift in Sources */,
+				A52AD58F2E30EDAA00868648 /* ExhibitionsView.swift in Sources */,
+				A52AD5972E30EE8800868648 /* SettingsView.swift in Sources */,
+				A5FABBD72E5050A1007A8ED7 /* FlexibleHeader.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -243,6 +409,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A52AD5692E30D5BB00868648 /* WozaArtTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -250,6 +417,8 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A52AD56D2E30D5BD00868648 /* WozaArtUITests.swift in Sources */,
+				A52AD56E2E30D5BD00868648 /* WozaArtUITestsLaunchTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -390,6 +559,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = NF5R33H474;
@@ -398,6 +568,8 @@
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Woza ART";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.lifestyle";
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -408,23 +580,25 @@
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
 				MACOSX_DEPLOYMENT_TARGET = 15.5;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = art.woza.WozaArt;
+				MARKETING_VERSION = 1.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = art.woza.ios;
+				"PRODUCT_BUNDLE_IDENTIFIER[sdk=macosx*]" = art.woza.macos;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = auto;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
 				XROS_DEPLOYMENT_TARGET = 26.0;
 			};
 			name = Debug;
@@ -434,6 +608,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = NF5R33H474;
@@ -442,6 +617,8 @@
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Woza ART";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.lifestyle";
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -452,23 +629,25 @@
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
 				MACOSX_DEPLOYMENT_TARGET = 15.5;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = art.woza.WozaArt;
+				MARKETING_VERSION = 1.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = art.woza.ios;
+				"PRODUCT_BUNDLE_IDENTIFIER[sdk=macosx*]" = art.woza.macos;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = auto;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
 				XROS_DEPLOYMENT_TARGET = 26.0;
 			};
 			name = Release;
@@ -481,19 +660,20 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = NF5R33H474;
 				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				MACOSX_DEPLOYMENT_TARGET = 15.5;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = art.woza.WozaArtTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = auto;
 				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WozaArt.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/WozaArt";
 				XROS_DEPLOYMENT_TARGET = 26.0;
 			};
@@ -507,19 +687,20 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = NF5R33H474;
 				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				MACOSX_DEPLOYMENT_TARGET = 15.5;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = art.woza.WozaArtTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = auto;
 				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WozaArt.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/WozaArt";
 				XROS_DEPLOYMENT_TARGET = 26.0;
 			};
@@ -532,19 +713,20 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = NF5R33H474;
 				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				MACOSX_DEPLOYMENT_TARGET = 15.5;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = art.woza.WozaArtUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = auto;
 				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_TARGET_NAME = WozaArt;
 				XROS_DEPLOYMENT_TARGET = 26.0;
 			};
@@ -557,19 +739,20 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = NF5R33H474;
 				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				MACOSX_DEPLOYMENT_TARGET = 15.5;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = art.woza.WozaArtUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = auto;
 				STRING_CATALOG_GENERATE_SYMBOLS = NO;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_TARGET_NAME = WozaArt;
 				XROS_DEPLOYMENT_TARGET = 26.0;
 			};
